@@ -8,7 +8,7 @@ i used the NVIDIA Jetson Orin Nano and connected it to my computer. Iupdated my 
    - train
    - test
    - val
-#Setup
+# Setup
 pip install ultralytics
 yolo task=classify mode=train model=yolov8n-cls.pt data=dataset epochs=50 imgz=224 
 yolo task=classify mode=val model=runs/classify/train3/weights/best.pt data=/path/to/your/dataset 
